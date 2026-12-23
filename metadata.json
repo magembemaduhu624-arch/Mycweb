@@ -1,0 +1,6 @@
+{
+  "name": "FIX CAMPUS",
+  "description": "Campus Maintenance and Problem Reporting Management System for students, administrators, and technicians.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
